@@ -33,23 +33,21 @@ Elevator orders pass through sellers, pilots, production and administrators. Wit
 
 ```text
 elevator-order-system/
-├── backend/    # Django REST API (6 modules)
-├── frontend/   # React + Vite app
+├── ElevatorOrderSystem/             # Django REST API (6 modules)
+├── ElevatorOrderSystem-frontend/    # React + Vite app
 └── README.md
 ```
-
-<!-- Adjust the folder names above to match your project -->
 
 ## Getting started
 
 ### Back end
 
 ```bash
-cd backend
+cd ElevatorOrderSystem
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env            # then add your own GEMINI_API_KEY
+cp .env.example .env            # Windows: copy .env.example .env, then add your own keys
 python manage.py migrate
 python manage.py runserver
 ```
@@ -57,7 +55,7 @@ python manage.py runserver
 ### Front end
 
 ```bash
-cd frontend
+cd ElevatorOrderSystem-frontend
 npm install
 npm run dev
 ```
