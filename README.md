@@ -2,7 +2,7 @@
 
 A multi-user web application that takes an elevator order from product configuration to production, with automatic reference generation, status tracking and an AI assistant that compares a new configuration with products the company already knows.
 
-Final-year project (PFA 2025/2026, EMSI), built during an internship at **Electronic Innovation** (14 June to 31 August 2026).
+Final-year project (PFA 2025/2026, EMSI), built during an internship at **Electronic Innovation**, Casablanca (14 June to 31 August 2026).
 
 <p align="center">
   <img src="docs/seller-new-order.jpg" alt="Seller screen: new order with 11 configuration parameters" width="900">
